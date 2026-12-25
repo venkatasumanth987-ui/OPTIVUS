@@ -6,14 +6,9 @@
 
 **Project stage:** Published prototype / MVP development · Hospital pilot validation pending
 
-## 🌐 Live Demo
+[Explore the OPTIVUS prototype](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 
-[![Live Demo](https://img.shields.io/badge/OPTIVUS-Live_Demo-gold?style=for-the-badge&logo=googlechrome&logoColor=white)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
-
-**Live Website:** [Explore OPTIVUS](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
-
-> This is a demonstration version of OPTIVUS by TECHLURA.
----
+[![OPTIVUS hospital inventory and procurement homepage](https://github.com/user-attachments/assets/bff3a417-9bb8-4400-aa2f-e1e758d79c36)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 
 ## Table of contents
 
