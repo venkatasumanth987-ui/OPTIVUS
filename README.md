@@ -2,7 +2,8 @@
 
 OPTIVUS helps hospital teams compare department requests with stock on hand, reorder points and batch expiry dates. The TECHLURA prototype uses illustrative data. Hospital pilot validation is pending.
 
-[Open the demo](https://optivus-techlura-2026.divinecoral5.chatgpt.site) · [Inspect the product preview](https://optivus-techlura-2026.divinecoral5.chatgpt.site#platform)
+[![Open the demo](https://img.shields.io/badge/Open_the_demo-26354F?style=for-the-badge&logo=openai&logoColor=white)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
+[![Inspect the product preview](https://img.shields.io/badge/Inspect_the_product_preview-57418B?style=for-the-badge&logo=openai&logoColor=white)](https://optivus-techlura-2026.divinecoral5.chatgpt.site#platform)
 
 [![OPTIVUS hospital inventory and procurement homepage](https://github.com/user-attachments/assets/bff3a417-9bb8-4400-aa2f-e1e758d79c36)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 
