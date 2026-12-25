@@ -1,45 +1,70 @@
 # OPTIVUS | Hospital inventory and procurement
 
-OPTIVUS helps hospital teams compare department requests with stock on hand, reorder points and batch expiry dates. The TECHLURA prototype uses illustrative data. Hospital pilot validation is pending.
+OPTIVUS is a TECHLURA prototype for hospital inventory and procurement teams. It brings a department request, current stock and batch details into the same review.
 
 [![Open the demo](https://img.shields.io/badge/Open_the_demo-26354F?style=for-the-badge&logo=openai&logoColor=white)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 [![Inspect the product preview](https://img.shields.io/badge/Inspect_the_product_preview-57418B?style=for-the-badge&logo=openai&logoColor=white)](https://optivus-techlura-2026.divinecoral5.chatgpt.site#platform)
 
 [![OPTIVUS hospital inventory and procurement homepage](https://github.com/user-attachments/assets/bff3a417-9bb8-4400-aa2f-e1e758d79c36)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 
-## Should the hospital place another order?
+## The problem
 
-**Check the stock level.** In the demo, Central Store holds 210 IV cannulas against a reorder point of 250. That difference prompts a review of incoming orders and expected demand.
+A department asks for supplies while the central store is already below its reorder point. Should staff issue existing stock or review a purchase? The answer depends on reservations, expiry dates, expected demand and orders already in progress.
+
+## How it works
+
+### 1. Compare stock with the reorder point
+
+In the sample inventory, Central Store holds **210 IV cannulas** against a reorder point of **250**. The 40-unit gap flags the item for review. The reorder point is a trigger, so the gap alone does not tell staff how many units to buy.
 
 [![Inventory overview comparing four consumables with their reorder points](https://github.com/user-attachments/assets/1713da3a-fe93-4706-ba01-e5297698280a)](https://optivus-techlura-2026.divinecoral5.chatgpt.site#platform)
 
-**Review the request.** Intensive Care requests 40 cannulas. The team needs to check how many units are reserved, when batch CV-108 expires and whether another order is already open. The request alone cannot establish a duplicate purchase.
+### 2. Review the ICU request
+
+Intensive Care requests 40 cannulas. The quantity happens to match the gap, but it describes a separate need. Check how many units are reserved, when batch CV-108 expires and whether an open order covers the same demand. Record the evidence for the person authorized to decide.
 
 [![Procurement review showing the ICU request, batch evidence and follow-up checks](https://github.com/user-attachments/assets/2a5be33d-1893-4889-a300-2629c4d21e39)](https://optivus-techlura-2026.divinecoral5.chatgpt.site#platform)
 
-## Decision workflow
+## Languages and tools
 
-```mermaid
-flowchart TD
-    A[Department request] --> B[Check available stock and expiry]
-    B --> C[Review reservations and open orders]
-    C --> D{Can usable stock cover demand?}
-    D -->|Yes| E[Review stock issue]
-    D -->|No| F[Review purchase requirement]
-    E --> G[Record authorized decision]
-    F --> G
+| Tool | Role |
+| --- | --- |
+| HTML and CSS | Present the inventory, request and procurement screens. |
+| JavaScript | Handles browser interactions and the Node.js build script. |
+| SQL and Cloudflare Workers | Support database migrations and server-side features. |
+
+## Project structure
+
+```text
+OPTIVUS/
+├── public/
+│   ├── index.html       Application entry point
+│   ├── app.js           Browser logic
+│   ├── styles.css       Shared presentation
+│   └── assets/          Images and view styles
+├── drizzle/             SQL migrations
+└── scripts/build.mjs    Static build script
 ```
 
-Hospital staff retain responsibility for stock issues and purchases. The sample figures demonstrate the review process. They do not establish savings or clinical outcomes.
+## Run locally
 
-## Build the prototype
+Install Node.js and Python 3. Build the static files, then serve the generated `dist/` directory at [localhost:8000](http://localhost:8000).
 
-With Node.js installed, run the [build script](./scripts/build.mjs) from the repository root.
-
-```sh
+```bash
+git clone https://github.com/venkatasumanth987-ui/OPTIVUS.git
+cd OPTIVUS
 node scripts/build.mjs
+python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-The build writes to `dist/`. Backend features require a Cloudflare Worker runtime, a configured database with the `DB` binding and the appropriate migrations. Keep integration secrets server-side and use sample data for demonstrations.
+## Notes and resources
 
-[Detailed architecture, pilot plan and limitations](https://github.com/venkatasumanth987-ui/OPTIVUS/blob/8a249e0a40b396312ce7917f9f001e0a5de3419c/README.md) · [Photo credits](./public/photo-credits.html)
+The static preview covers the frontend. Backend features need a Cloudflare Worker runtime, a configured `DB` binding and the matching [migrations](./drizzle/). Keep integration secrets on the server.
+
+The figures are illustrative. Hospital pilot validation is pending. Authorized hospital staff remain responsible for stock issues and purchase decisions.
+
+## About the author
+
+**[B Venkata Sumanth](https://github.com/venkatasumanth987-ui)**
+
+I work on data analytics, machine learning and web applications. I enjoy turning a practical question into a project that others can run, explore and learn from.
