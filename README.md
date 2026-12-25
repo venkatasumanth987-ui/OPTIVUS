@@ -2,7 +2,7 @@
 
 OPTIVUS is a TECHLURA prototype for hospital inventory and procurement teams. It brings a department request, current stock and batch details into the same review.
 
-[![Open the demo](https://img.shields.io/badge/Open_the_demo-26354F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
+[![Live Demo](./docs/readme/live-demo.svg)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 
 [![OPTIVUS hospital inventory and procurement homepage](https://github.com/user-attachments/assets/bff3a417-9bb8-4400-aa2f-e1e758d79c36)](https://optivus-techlura-2026.divinecoral5.chatgpt.site)
 
